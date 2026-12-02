@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "macbookpro",
-  "updatedAt": "2026-12-01T00:40:15.377Z",
+  "updatedAt": "2026-12-02T00:40:20.416Z",
   "totals": {
-    "totalTokens": 32469542144,
-    "inputTokens": 578413925,
-    "outputTokens": 139536560,
-    "cacheCreationTokens": 691473210,
-    "cacheReadTokens": 31067532859,
-    "totalCost": 28393.771852629998
+    "totalTokens": 33318239924,
+    "inputTokens": 580157376,
+    "outputTokens": 144717963,
+    "cacheCreationTokens": 721685329,
+    "cacheReadTokens": 31879040291,
+    "totalCost": 29084.636868800015
   },
   "daily": [
     {
@@ -2548,11 +2548,11 @@
       "outputTokens": 9726,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 1937664,
-      "totalCost": 3.543924,
+      "totalCost": 4.5138300000000005,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 3.543924,
+          "cost": 4.5138300000000005,
           "totalTokens": 0,
           "inputTokens": 233625,
           "outputTokens": 9726,
@@ -2569,7 +2569,7 @@
       "outputTokens": 31161,
       "cacheCreationTokens": 38326,
       "cacheReadTokens": 3082869,
-      "totalCost": 7.059793900000001,
+      "totalCost": 7.452777500000001,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5",
@@ -2603,7 +2603,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.3637944,
+          "cost": 1.756778,
           "totalTokens": 0,
           "inputTokens": 125156,
           "outputTokens": 5695,
@@ -2664,7 +2664,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 14.169643,
+          "cost": 14.357484,
           "totalTokens": 0,
           "inputTokens": 445954,
           "outputTokens": 28063,
@@ -2691,7 +2691,7 @@
       "outputTokens": 312803,
       "cacheCreationTokens": 332755,
       "cacheReadTokens": 37711483,
-      "totalCost": 48.43125524999999,
+      "totalCost": 50.55278336,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5",
@@ -2715,7 +2715,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 39.4618368,
+          "cost": 50.543206,
           "totalTokens": 0,
           "inputTokens": 1817741,
           "outputTokens": 121591,
@@ -2752,11 +2752,11 @@
       "outputTokens": 195985,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 25722624,
-      "totalCost": 50.9840095,
+      "totalCost": 57.23746664,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 50.520694999999996,
+          "cost": 57.219988,
           "totalTokens": 0,
           "inputTokens": 1981070,
           "outputTokens": 195550,
@@ -2793,11 +2793,11 @@
       "outputTokens": 408485,
       "cacheCreationTokens": 135030,
       "cacheReadTokens": 90295589,
-      "totalCost": 100.94598927999999,
+      "totalCost": 127.40942428000001,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 93.13023999999999,
+          "cost": 119.593675,
           "totalTokens": 0,
           "inputTokens": 4119805,
           "outputTokens": 343967,
@@ -2978,11 +2978,11 @@
       "outputTokens": 105503,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 25557376,
-      "totalCost": 6.7040177,
+      "totalCost": 8.24404856,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 5.0095776,
+          "cost": 6.685122,
           "totalTokens": 0,
           "inputTokens": 151659,
           "outputTokens": 42315,
@@ -3029,11 +3029,11 @@
       "outputTokens": 75341,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 12496128,
-      "totalCost": 19.70382592,
+      "totalCost": 25.33548192,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 19.545064,
+          "cost": 25.17672,
           "totalTokens": 0,
           "inputTokens": 832038,
           "outputTokens": 74539,
@@ -3080,11 +3080,11 @@
       "outputTokens": 16591,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 2097152,
-      "totalCost": 4.100491679999999,
+      "totalCost": 5.28466168,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 4.092359999999999,
+          "cost": 5.27653,
           "totalTokens": 0,
           "inputTokens": 224157,
           "outputTokens": 16108,
@@ -3135,7 +3135,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 61.514365999999995,
+          "cost": 67.025702,
           "totalTokens": 0,
           "inputTokens": 1793353,
           "outputTokens": 164265,
@@ -3196,7 +3196,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 42.474572,
+          "cost": 42.563556000000005,
           "totalTokens": 0,
           "inputTokens": 1353209,
           "outputTokens": 103333,
@@ -3233,7 +3233,7 @@
       "outputTokens": 636604,
       "cacheCreationTokens": 3127424,
       "cacheReadTokens": 151031399,
-      "totalCost": 118.39549950000008,
+      "totalCost": 118.64279906000009,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5",
@@ -3257,7 +3257,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.1370170000000002,
+          "cost": 1.45974,
           "totalTokens": 0,
           "inputTokens": 105147,
           "outputTokens": 7815,
@@ -3294,7 +3294,7 @@
       "outputTokens": 843759,
       "cacheCreationTokens": 8891945,
       "cacheReadTokens": 307921145,
-      "totalCost": 301.1737019999999,
+      "totalCost": 303.57566115999987,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5",
@@ -3318,7 +3318,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 9.324745,
+          "cost": 11.811760000000001,
           "totalTokens": 0,
           "inputTokens": 589746,
           "outputTokens": 27169,
@@ -3369,7 +3369,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 40.134209600000005,
+          "cost": 51.611852,
           "totalTokens": 0,
           "inputTokens": 1346776,
           "outputTokens": 144409,
@@ -3436,11 +3436,11 @@
       "outputTokens": 340400,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 96691840,
-      "totalCost": 99.68300175999998,
+      "totalCost": 115.84915311999998,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 99.36738199999999,
+          "cost": 115.32396599999998,
           "totalTokens": 0,
           "inputTokens": 3291369,
           "outputTokens": 325425,
@@ -3477,11 +3477,11 @@
       "outputTokens": 555407,
       "cacheCreationTokens": 85544,
       "cacheReadTokens": 139216078,
-      "totalCost": 104.36721975,
+      "totalCost": 132.1172793,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 102.343097,
+          "cost": 130.065831,
           "totalTokens": 0,
           "inputTokens": 4591019,
           "outputTokens": 523487,
@@ -3538,11 +3538,11 @@
       "outputTokens": 462552,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 131868416,
-      "totalCost": 100.64285039999999,
+      "totalCost": 117.41828695999999,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 100.004595,
+          "cost": 116.87415399999999,
           "totalTokens": 0,
           "inputTokens": 4162471,
           "outputTokens": 457640,
@@ -3593,7 +3593,7 @@
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 96.43759299999999,
+          "cost": 116.80017900000001,
           "totalTokens": 0,
           "inputTokens": 3924114,
           "outputTokens": 749682,
@@ -3640,11 +3640,11 @@
       "outputTokens": 286596,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 37448192,
-      "totalCost": 56.390606399999996,
+      "totalCost": 73.331243,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 56.390606399999996,
+          "cost": 73.331243,
           "totalTokens": 0,
           "inputTokens": 1972025,
           "outputTokens": 286596,
@@ -3661,11 +3661,11 @@
       "outputTokens": 220287,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 41371392,
-      "totalCost": 58.089068000000005,
+      "totalCost": 74.78550999999999,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 58.089068000000005,
+          "cost": 74.78550999999999,
           "totalTokens": 0,
           "inputTokens": 2170681,
           "outputTokens": 220287,
@@ -3696,7 +3696,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 0.18461119999999998,
+          "cost": 0.236014,
           "totalTokens": 0,
           "inputTokens": 17021,
           "outputTokens": 525,
@@ -3717,7 +3717,7 @@
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 124.108227,
+          "cost": 140.651293,
           "totalTokens": 0,
           "inputTokens": 3114846,
           "outputTokens": 500926,
@@ -3764,11 +3764,11 @@
       "outputTokens": 549680,
       "cacheCreationTokens": 602512,
       "cacheReadTokens": 79544369,
-      "totalCost": 98.82964849999999,
+      "totalCost": 106.28376585999999,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 84.156425,
+          "cost": 105.81227099999998,
           "totalTokens": 0,
           "inputTokens": 3155914,
           "outputTokens": 385295,
@@ -3835,11 +3835,11 @@
       "outputTokens": 138356,
       "cacheCreationTokens": 56723,
       "cacheReadTokens": 27711366,
-      "totalCost": 41.44755800000001,
+      "totalCost": 50.351604560000006,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 41.341201000000005,
+          "cost": 50.343096,
           "totalTokens": 0,
           "inputTokens": 1529939,
           "outputTokens": 130742,
@@ -3886,11 +3886,11 @@
       "outputTokens": 7615,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 1047296,
-      "totalCost": 1.273443,
+      "totalCost": 1.40243,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.273443,
+          "cost": 1.40243,
           "totalTokens": 0,
           "inputTokens": 104269,
           "outputTokens": 7615,
@@ -3907,11 +3907,11 @@
       "outputTokens": 130658,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 33026560,
-      "totalCost": 41.1717608,
+      "totalCost": 52.757171,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 41.1717608,
+          "cost": 52.757171,
           "totalTokens": 0,
           "inputTokens": 1258579,
           "outputTokens": 130658,
@@ -3928,11 +3928,11 @@
       "outputTokens": 12983,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 4517120,
-      "totalCost": 6.4899576,
+      "totalCost": 8.225727000000001,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 6.4899576,
+          "cost": 8.225727000000001,
           "totalTokens": 0,
           "inputTokens": 353820,
           "outputTokens": 12983,
@@ -3949,11 +3949,11 @@
       "outputTokens": 64587,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 18325504,
-      "totalCost": 18.683658519999998,
+      "totalCost": 23.836065119999997,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 18.6125664,
+          "cost": 23.764972999999998,
           "totalTokens": 0,
           "inputTokens": 689509,
           "outputTokens": 62045,
@@ -3990,11 +3990,11 @@
       "outputTokens": 34001,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 8169728,
-      "totalCost": 11.93214896,
+      "totalCost": 15.250325759999999,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 11.9221872,
+          "cost": 15.240364,
           "totalTokens": 0,
           "inputTokens": 504972,
           "outputTokens": 33763,
@@ -4031,11 +4031,11 @@
       "outputTokens": 153005,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 31760640,
-      "totalCost": 42.763112500000005,
+      "totalCost": 51.8614566,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 40.232485600000004,
+          "cost": 51.698707,
           "totalTokens": 0,
           "inputTokens": 1521806,
           "outputTokens": 146195,
@@ -4096,7 +4096,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 7.664735199999999,
+          "cost": 9.791464000000001,
           "totalTokens": 0,
           "inputTokens": 602667,
           "outputTokens": 24220,
@@ -4178,7 +4178,7 @@
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 15.216776,
+          "cost": 15.939982,
           "totalTokens": 0,
           "inputTokens": 965551,
           "outputTokens": 22673,
@@ -4225,7 +4225,7 @@
       "outputTokens": 478582,
       "cacheCreationTokens": 66125,
       "cacheReadTokens": 116589423,
-      "totalCost": 291.585447285,
+      "totalCost": 293.141093485,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6-astra",
@@ -4239,7 +4239,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 5.762841,
+          "cost": 7.090091,
           "totalTokens": 0,
           "inputTokens": 489157,
           "outputTokens": 34407,
@@ -4330,7 +4330,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 25.229134400000003,
+          "cost": 30.447677600000002,
           "totalTokens": 0,
           "inputTokens": 997879,
           "outputTokens": 73143,
@@ -4381,7 +4381,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.9238784,
+          "cost": 2.464458,
           "totalTokens": 0,
           "inputTokens": 81643,
           "outputTokens": 5961,
@@ -4452,7 +4452,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 2.103592,
+          "cost": 2.6977100000000003,
           "totalTokens": 0,
           "inputTokens": 123175,
           "outputTokens": 6822,
@@ -4479,11 +4479,11 @@
       "outputTokens": 27445,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 6515584,
-      "totalCost": 12.6668448,
+      "totalCost": 14.1154224,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 5.1905504,
+          "cost": 6.6391279999999995,
           "totalTokens": 0,
           "inputTokens": 311064,
           "outputTokens": 15094,
@@ -4530,11 +4530,11 @@
       "outputTokens": 35555,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 9225600,
-      "totalCost": 13.510372879999998,
+      "totalCost": 15.677271479999998,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 7.8970944,
+          "cost": 10.063993,
           "totalTokens": 0,
           "inputTokens": 570400,
           "outputTokens": 24340,
@@ -4605,7 +4605,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 3.1289128,
+          "cost": 3.998996,
           "totalTokens": 0,
           "inputTokens": 245210,
           "outputTokens": 11735,
@@ -4798,7 +4798,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 6.6603072,
+          "cost": 8.445824,
           "totalTokens": 0,
           "inputTokens": 193848,
           "outputTokens": 12044,
@@ -4879,7 +4879,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 2.61376,
+          "cost": 3.3353800000000002,
           "totalTokens": 0,
           "inputTokens": 182614,
           "outputTokens": 6818,
@@ -4940,7 +4940,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 3.0616656,
+          "cost": 3.904532,
           "totalTokens": 0,
           "inputTokens": 169212,
           "outputTokens": 7745,
@@ -4987,7 +4987,7 @@
       "outputTokens": 928545,
       "cacheCreationTokens": 2678162,
       "cacheReadTokens": 134458071,
-      "totalCost": 260.44668815,
+      "totalCost": 261.00127815,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6-astra",
@@ -5001,7 +5001,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.93876,
+          "cost": 2.49335,
           "totalTokens": 0,
           "inputTokens": 104931,
           "outputTokens": 6990,
@@ -5038,7 +5038,7 @@
       "outputTokens": 1483194,
       "cacheCreationTokens": 2966408,
       "cacheReadTokens": 250724798,
-      "totalCost": 414.88613110000006,
+      "totalCost": 415.69131030000005,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6-astra",
@@ -5072,7 +5072,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 2.8951168,
+          "cost": 3.7002960000000003,
           "totalTokens": 0,
           "inputTokens": 154124,
           "outputTokens": 8140,
@@ -5211,7 +5211,7 @@
       "outputTokens": 2690641,
       "cacheCreationTokens": 3906335,
       "cacheReadTokens": 772809989,
-      "totalCost": 1134.3047672999999,
+      "totalCost": 1135.7039005,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6-astra",
@@ -5245,7 +5245,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 5.2171328,
+          "cost": 6.616266,
           "totalTokens": 0,
           "inputTokens": 185619,
           "outputTokens": 9485,
@@ -5272,7 +5272,7 @@
       "outputTokens": 689926,
       "cacheCreationTokens": 733994,
       "cacheReadTokens": 190416819,
-      "totalCost": 280.495456,
+      "totalCost": 281.70048679999996,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6-astra",
@@ -5286,7 +5286,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 4.5187631999999995,
+          "cost": 5.723794000000001,
           "totalTokens": 0,
           "inputTokens": 247905,
           "outputTokens": 7534,
@@ -5333,7 +5333,7 @@
       "outputTokens": 1102792,
       "cacheCreationTokens": 4487384,
       "cacheReadTokens": 213822495,
-      "totalCost": 148.08223096000006,
+      "totalCost": 148.77197616000007,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6-astra",
@@ -5347,7 +5347,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 2.5220607999999998,
+          "cost": 3.211806,
           "totalTokens": 0,
           "inputTokens": 145969,
           "outputTokens": 5923,
@@ -5414,7 +5414,7 @@
       "outputTokens": 1018447,
       "cacheCreationTokens": 13070662,
       "cacheReadTokens": 410961016,
-      "totalCost": 195.86946601999995,
+      "totalCost": 196.49649801999996,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -5438,7 +5438,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 2.2352480000000003,
+          "cost": 2.86228,
           "totalTokens": 0,
           "inputTokens": 117744,
           "outputTokens": 6822,
@@ -5475,7 +5475,7 @@
       "outputTokens": 902430,
       "cacheCreationTokens": 10718688,
       "cacheReadTokens": 480809419,
-      "totalCost": 305.7998279999998,
+      "totalCost": 306.51478879999985,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -5499,7 +5499,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 2.6581632,
+          "cost": 3.3731240000000002,
           "totalTokens": 0,
           "inputTokens": 164174,
           "outputTokens": 5042,
@@ -5648,7 +5648,7 @@
       "outputTokens": 1197825,
       "cacheCreationTokens": 5591059,
       "cacheReadTokens": 392727574,
-      "totalCost": 227.51250707,
+      "totalCost": 228.28940187,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6-astra",
@@ -5682,7 +5682,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 2.8481392,
+          "cost": 3.6250340000000003,
           "totalTokens": 0,
           "inputTokens": 209245,
           "outputTokens": 6486,
@@ -5753,7 +5753,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 3.2012479999999996,
+          "cost": 4.09798,
           "totalTokens": 0,
           "inputTokens": 166858,
           "outputTokens": 9642,
@@ -5790,7 +5790,7 @@
       "outputTokens": 722441,
       "cacheCreationTokens": 2013310,
       "cacheReadTokens": 204511893,
-      "totalCost": 122.56742768000001,
+      "totalCost": 124.27760528,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6-astra",
@@ -5804,7 +5804,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 6.325030399999999,
+          "cost": 8.035207999999999,
           "totalTokens": 0,
           "inputTokens": 257548,
           "outputTokens": 12892,
@@ -5875,7 +5875,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 4.0179504,
+          "cost": 5.1118179999999995,
           "totalTokens": 0,
           "inputTokens": 174149,
           "outputTokens": 8938,
@@ -5922,7 +5922,7 @@
       "outputTokens": 698282,
       "cacheCreationTokens": 855366,
       "cacheReadTokens": 191464768,
-      "totalCost": 160.17566535999998,
+      "totalCost": 160.90021016,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -5946,7 +5946,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 2.5925391999999996,
+          "cost": 3.317084,
           "totalTokens": 0,
           "inputTokens": 141632,
           "outputTokens": 7641,
@@ -6125,11 +6125,11 @@
       "outputTokens": 286126,
       "cacheCreationTokens": 1162847,
       "cacheReadTokens": 45343510,
-      "totalCost": 29.672662440000003,
+      "totalCost": 31.222603240000005,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 5.8694432,
+          "cost": 7.419384,
           "totalTokens": 0,
           "inputTokens": 281280,
           "outputTokens": 8258,
@@ -6196,7 +6196,7 @@
       "outputTokens": 2136601,
       "cacheCreationTokens": 11921018,
       "cacheReadTokens": 932722546,
-      "totalCost": 338.90544171999994,
+      "totalCost": 340.21526091999993,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6.1-sol",
@@ -6220,7 +6220,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 4.8624768000000005,
+          "cost": 6.172296,
           "totalTokens": 0,
           "inputTokens": 218284,
           "outputTokens": 9420,
@@ -6277,7 +6277,7 @@
       "outputTokens": 546032,
       "cacheCreationTokens": 3369575,
       "cacheReadTokens": 122791967,
-      "totalCost": 100.39610676000001,
+      "totalCost": 102.13799876000002,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -6301,7 +6301,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 6.5731280000000005,
+          "cost": 8.315019999999999,
           "totalTokens": 0,
           "inputTokens": 236144,
           "outputTokens": 9861,
@@ -6358,7 +6358,7 @@
       "outputTokens": 377957,
       "cacheCreationTokens": 3293843,
       "cacheReadTokens": 186298768,
-      "totalCost": 87.04215608000001,
+      "totalCost": 88.65244888000001,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6-astra",
@@ -6382,7 +6382,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 6.099251199999999,
+          "cost": 7.709544,
           "totalTokens": 0,
           "inputTokens": 428961,
           "outputTokens": 10228,
@@ -6429,7 +6429,7 @@
       "outputTokens": 96102,
       "cacheCreationTokens": 508709,
       "cacheReadTokens": 11836864,
-      "totalCost": 9.773547480000001,
+      "totalCost": 10.156730880000001,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -6443,7 +6443,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.3986736,
+          "cost": 1.781857,
           "totalTokens": 0,
           "inputTokens": 106963,
           "outputTokens": 6703,
@@ -6562,7 +6562,7 @@
       "outputTokens": 901505,
       "cacheCreationTokens": 611082,
       "cacheReadTokens": 205736233,
-      "totalCost": 54.93401132000001,
+      "totalCost": 55.21641532000001,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6.1-sol",
@@ -6576,7 +6576,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.020736,
+          "cost": 1.30314,
           "totalTokens": 0,
           "inputTokens": 98300,
           "outputTokens": 5444,
@@ -6653,7 +6653,7 @@
       "outputTokens": 1476147,
       "cacheCreationTokens": 4329348,
       "cacheReadTokens": 311319634,
-      "totalCost": 118.66314753,
+      "totalCost": 119.12794793,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -6667,7 +6667,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.6780416,
+          "cost": 2.142842,
           "totalTokens": 0,
           "inputTokens": 132006,
           "outputTokens": 9058,
@@ -6744,7 +6744,7 @@
       "outputTokens": 515657,
       "cacheCreationTokens": 16184989,
       "cacheReadTokens": 941223557,
-      "totalCost": 324.9660752400006,
+      "totalCost": 325.21484524000056,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6.1-sol",
@@ -6758,7 +6758,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 0.87066,
+          "cost": 1.1194300000000001,
           "totalTokens": 0,
           "inputTokens": 85312,
           "outputTokens": 6221,
@@ -6819,7 +6819,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.1996159999999998,
+          "cost": 1.5363499999999999,
           "totalTokens": 0,
           "inputTokens": 97250,
           "outputTokens": 7366,
@@ -6900,7 +6900,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 0.8785384,
+          "cost": 1.125553,
           "totalTokens": 0,
           "inputTokens": 102181,
           "outputTokens": 5476,
@@ -7002,7 +7002,7 @@
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 2.2763432,
+          "cost": 2.8958290000000004,
           "totalTokens": 0,
           "inputTokens": 241105,
           "outputTokens": 10080,
@@ -7083,7 +7083,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 0.7182616,
+          "cost": 0.9247320000000001,
           "totalTokens": 0,
           "inputTokens": 82478,
           "outputTokens": 5381,
@@ -7164,7 +7164,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.4625607999999999,
+          "cost": 1.8644560000000001,
           "totalTokens": 0,
           "inputTokens": 106870,
           "outputTokens": 7251,
@@ -7205,7 +7205,7 @@
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.2796391999999999,
+          "cost": 1.6354140000000001,
           "totalTokens": 0,
           "inputTokens": 107584,
           "outputTokens": 7173,
@@ -7266,7 +7266,7 @@
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.048824,
+          "cost": 1.346845,
           "totalTokens": 0,
           "inputTokens": 89111,
           "outputTokens": 7163,
@@ -7449,7 +7449,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.4526112,
+          "cost": 1.8499990000000002,
           "totalTokens": 0,
           "inputTokens": 136649,
           "outputTokens": 6847,
@@ -7500,7 +7500,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.1699272,
+          "cost": 1.496454,
           "totalTokens": 0,
           "inputTokens": 131960,
           "outputTokens": 6809,
@@ -7571,7 +7571,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.0897344,
+          "cost": 1.393383,
           "totalTokens": 0,
           "inputTokens": 90921,
           "outputTokens": 6243,
@@ -7642,7 +7642,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 0.8513192,
+          "cost": 1.090799,
           "totalTokens": 0,
           "inputTokens": 79543,
           "outputTokens": 5330,
@@ -7693,7 +7693,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.1277224,
+          "cost": 1.447528,
           "totalTokens": 0,
           "inputTokens": 98174,
           "outputTokens": 7575,
@@ -7792,7 +7792,7 @@
       "outputTokens": 1015708,
       "cacheCreationTokens": 6616700,
       "cacheReadTokens": 165245787,
-      "totalCost": 108.46306217999998,
+      "totalCost": 108.83041857999999,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -7816,7 +7816,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.3279256,
+          "cost": 1.6952820000000002,
           "totalTokens": 0,
           "inputTokens": 112824,
           "outputTokens": 7075,
@@ -7853,7 +7853,7 @@
       "outputTokens": 456230,
       "cacheCreationTokens": 5213715,
       "cacheReadTokens": 66738914,
-      "totalCost": 60.02530599999997,
+      "totalCost": 60.48708839999997,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -7877,7 +7877,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.6860496,
+          "cost": 2.147832,
           "totalTokens": 0,
           "inputTokens": 126036,
           "outputTokens": 8054,
@@ -7904,11 +7904,11 @@
       "outputTokens": 498840,
       "cacheCreationTokens": 3320237,
       "cacheReadTokens": 71426340,
-      "totalCost": 54.874932,
+      "totalCost": 55.2497306,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.3325744,
+          "cost": 1.707373,
           "totalTokens": 0,
           "inputTokens": 118663,
           "outputTokens": 8331,
@@ -7955,7 +7955,7 @@
       "outputTokens": 1210485,
       "cacheCreationTokens": 5886818,
       "cacheReadTokens": 224960661,
-      "totalCost": 103.75743400000005,
+      "totalCost": 104.02344820000005,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -7979,7 +7979,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 0.9291767999999999,
+          "cost": 1.195191,
           "totalTokens": 0,
           "inputTokens": 86843,
           "outputTokens": 6744,
@@ -8016,7 +8016,7 @@
       "outputTokens": 1149525,
       "cacheCreationTokens": 6814891,
       "cacheReadTokens": 201149051,
-      "totalCost": 112.37227940000002,
+      "totalCost": 112.64930440000003,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -8040,7 +8040,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 0.9920999999999999,
+          "cost": 1.2691249999999998,
           "totalTokens": 0,
           "inputTokens": 98193,
           "outputTokens": 5800,
@@ -8149,7 +8149,7 @@
       "outputTokens": 1111022,
       "cacheCreationTokens": 7683087,
       "cacheReadTokens": 174680143,
-      "totalCost": 97.16585927499999,
+      "totalCost": 97.23422587499998,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -8183,7 +8183,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 0.2474664,
+          "cost": 0.315833,
           "totalTokens": 0,
           "inputTokens": 40493,
           "outputTokens": 1300,
@@ -8230,7 +8230,7 @@
       "outputTokens": 1389755,
       "cacheCreationTokens": 7717224,
       "cacheReadTokens": 261816976,
-      "totalCost": 187.13892006000006,
+      "totalCost": 187.64550946000006,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -8254,7 +8254,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.8609776,
+          "cost": 2.367567,
           "totalTokens": 0,
           "inputTokens": 117429,
           "outputTokens": 8269,
@@ -8321,7 +8321,7 @@
       "outputTokens": 1562663,
       "cacheCreationTokens": 12378931,
       "cacheReadTokens": 301005025,
-      "totalCost": 272.49578306999996,
+      "totalCost": 272.70105326999993,
       "modelBreakdowns": [
         {
           "modelName": "claude-fable-5-2",
@@ -8355,7 +8355,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 0.7101608,
+          "cost": 0.9154309999999999,
           "totalTokens": 0,
           "inputTokens": 62783,
           "outputTokens": 5546,
@@ -8422,7 +8422,7 @@
       "outputTokens": 764058,
       "cacheCreationTokens": 4011811,
       "cacheReadTokens": 102093888,
-      "totalCost": 95.24267879999998,
+      "totalCost": 95.38211419999998,
       "modelBreakdowns": [
         {
           "modelName": "claude-fable-5-2",
@@ -8466,7 +8466,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 0.47512160000000003,
+          "cost": 0.614557,
           "totalTokens": 0,
           "inputTokens": 54759,
           "outputTokens": 4131,
@@ -8503,7 +8503,7 @@
       "outputTokens": 484202,
       "cacheCreationTokens": 2876589,
       "cacheReadTokens": 68545120,
-      "totalCost": 64.49817732,
+      "totalCost": 64.84172352,
       "modelBreakdowns": [
         {
           "modelName": "claude-fable-5-2",
@@ -8527,7 +8527,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.2325247999999998,
+          "cost": 1.576071,
           "totalTokens": 0,
           "inputTokens": 101145,
           "outputTokens": 7083,
@@ -8666,7 +8666,7 @@
       "outputTokens": 1213748,
       "cacheCreationTokens": 6757560,
       "cacheReadTokens": 327088680,
-      "totalCost": 136.70611810000014,
+      "totalCost": 136.96290630000013,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -8690,7 +8690,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 0.8940128,
+          "cost": 1.150801,
           "totalTokens": 0,
           "inputTokens": 100183,
           "outputTokens": 6657,
@@ -8771,7 +8771,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.1223656,
+          "cost": 1.439212,
           "totalTokens": 0,
           "inputTokens": 95754,
           "outputTokens": 7251,
@@ -8838,7 +8838,7 @@
       "outputTokens": 1605988,
       "cacheCreationTokens": 9762312,
       "cacheReadTokens": 467719809,
-      "totalCost": 243.54000507499993,
+      "totalCost": 244.42021607499993,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -8872,7 +8872,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 3.150504,
+          "cost": 4.030715,
           "totalTokens": 0,
           "inputTokens": 257217,
           "outputTokens": 18517,
@@ -8919,7 +8919,7 @@
       "outputTokens": 1864742,
       "cacheCreationTokens": 11022881,
       "cacheReadTokens": 491552602,
-      "totalCost": 271.94973379999993,
+      "totalCost": 272.50378599999993,
       "modelBreakdowns": [
         {
           "modelName": "claude-fable-5-2",
@@ -8953,7 +8953,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 2.0211688,
+          "cost": 2.575221,
           "totalTokens": 0,
           "inputTokens": 162081,
           "outputTokens": 9752,
@@ -9010,7 +9010,7 @@
       "outputTokens": 2330572,
       "cacheCreationTokens": 14655994,
       "cacheReadTokens": 396417193,
-      "totalCost": 359.7036009999996,
+      "totalCost": 360.0536037999996,
       "modelBreakdowns": [
         {
           "modelName": "claude-fable-5-2",
@@ -9064,7 +9064,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.2469511999999998,
+          "cost": 1.596954,
           "totalTokens": 0,
           "inputTokens": 114228,
           "outputTokens": 7653,
@@ -9263,7 +9263,7 @@
       "outputTokens": 1301180,
       "cacheCreationTokens": 11490913,
       "cacheReadTokens": 368257570,
-      "totalCost": 192.19281525000008,
+      "totalCost": 192.68102525000006,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -9287,7 +9287,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.77892,
+          "cost": 2.26713,
           "totalTokens": 0,
           "inputTokens": 140578,
           "outputTokens": 8696,
@@ -9354,7 +9354,7 @@
       "outputTokens": 3484686,
       "cacheCreationTokens": 18605896,
       "cacheReadTokens": 937545545,
-      "totalCost": 397.0359644499997,
+      "totalCost": 397.3565224499997,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -9388,7 +9388,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.116792,
+          "cost": 1.43735,
           "totalTokens": 0,
           "inputTokens": 104462,
           "outputTokens": 8272,
@@ -9435,7 +9435,7 @@
       "outputTokens": 1313974,
       "cacheCreationTokens": 17988996,
       "cacheReadTokens": 332537653,
-      "totalCost": 220.7243627000002,
+      "totalCost": 221.0269163000002,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -9469,7 +9469,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.0560544,
+          "cost": 1.3586080000000003,
           "totalTokens": 0,
           "inputTokens": 79784,
           "outputTokens": 7708,
@@ -9506,7 +9506,7 @@
       "outputTokens": 2876406,
       "cacheCreationTokens": 21421376,
       "cacheReadTokens": 495008700,
-      "totalCost": 316.8257043150004,
+      "totalCost": 317.2459195150004,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -9540,7 +9540,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.4859208000000002,
+          "cost": 1.906136,
           "totalTokens": 0,
           "inputTokens": 117382,
           "outputTokens": 9747,
@@ -9587,7 +9587,7 @@
       "outputTokens": 4188288,
       "cacheCreationTokens": 37332682,
       "cacheReadTokens": 960380719,
-      "totalCost": 512.0927732550012,
+      "totalCost": 512.3109038550012,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -9621,7 +9621,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 0.7169424,
+          "cost": 0.9350729999999999,
           "totalTokens": 0,
           "inputTokens": 74139,
           "outputTokens": 7779,
@@ -9840,7 +9840,7 @@
       "outputTokens": 2327987,
       "cacheCreationTokens": 25606070,
       "cacheReadTokens": 480553303,
-      "totalCost": 284.3349304,
+      "totalCost": 284.57446960000004,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -9904,7 +9904,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 0.8613967999999999,
+          "cost": 1.1009360000000001,
           "totalTokens": 0,
           "inputTokens": 93892,
           "outputTokens": 4838,
@@ -9916,21 +9916,21 @@
     },
     {
       "period": "2026-12-01",
-      "totalTokens": 147137121,
-      "inputTokens": 1050348,
-      "outputTokens": 589861,
-      "cacheCreationTokens": 9106195,
-      "cacheReadTokens": 136389408,
-      "totalCost": 88.81816359999992,
+      "totalTokens": 465974282,
+      "inputTokens": 1387167,
+      "outputTokens": 2644603,
+      "cacheCreationTokens": 25646604,
+      "cacheReadTokens": 436294599,
+      "totalCost": 308.16205740000044,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
-          "cost": 80.01871199999994,
+          "cost": 290.3980542000004,
           "totalTokens": 0,
-          "inputTokens": 1084,
-          "outputTokens": 489159,
-          "cacheCreationTokens": 8470942,
-          "cacheReadTokens": 115509255,
+          "inputTokens": 4154,
+          "outputTokens": 2455946,
+          "cacheCreationTokens": 23663462,
+          "cacheReadTokens": 400310086,
           "totalCost": 0
         },
         {
@@ -9945,27 +9945,27 @@
         },
         {
           "modelName": "claude-sonnet-5-5",
-          "cost": 2.5699474000000007,
+          "cost": 9.387826600000002,
           "totalTokens": 0,
-          "inputTokens": 88,
-          "outputTokens": 22242,
-          "cacheCreationTokens": 635253,
-          "cacheReadTokens": 3844889,
+          "inputTokens": 328,
+          "outputTokens": 94963,
+          "cacheCreationTokens": 1983142,
+          "cacheReadTokens": 17045121,
           "totalCost": 0
         },
         {
           "modelName": "gpt-6.2-sol",
-          "cost": 1.6179743999999998,
+          "cost": 2.433096,
           "totalTokens": 0,
-          "inputTokens": 285154,
-          "outputTokens": 33294,
+          "inputTokens": 528901,
+          "outputTokens": 48179,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 7147264,
+          "cacheReadTokens": 8935040,
           "totalCost": 0
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.0407752,
+          "cost": 1.340904,
           "totalTokens": 0,
           "inputTokens": 96726,
           "outputTokens": 7987,
@@ -9982,133 +9982,245 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 0,
           "totalCost": 0
+        },
+        {
+          "modelName": "gpt-6-astra",
+          "cost": 1.031422,
+          "totalTokens": 0,
+          "inputTokens": 89762,
+          "outputTokens": 349,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 116352,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-02",
+      "totalTokens": 529860619,
+      "inputTokens": 1406632,
+      "outputTokens": 3126661,
+      "cacheCreationTokens": 13671710,
+      "cacheReadTokens": 511602241,
+      "totalCost": 253.59875425000007,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 242.58841280000007,
+          "totalTokens": 0,
+          "inputTokens": 3976,
+          "outputTokens": 2995216,
+          "cacheCreationTokens": 13425172,
+          "cacheReadTokens": 475573434,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-6.1-sol",
+          "cost": 4.6166204,
+          "totalTokens": 0,
+          "inputTokens": 363065,
+          "outputTokens": 47345,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 15555328,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-neon",
+          "cost": 2.3780515500000003,
+          "totalTokens": 0,
+          "inputTokens": 242942,
+          "outputTokens": 17845,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 7000737,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-6.2-sol",
+          "cost": 1.8033536000000001,
+          "totalTokens": 0,
+          "inputTokens": 286565,
+          "outputTokens": 34047,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 8897536,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-5.6-sol",
+          "cost": 1.351747,
+          "totalTokens": 0,
+          "inputTokens": 111779,
+          "outputTokens": 6742,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1181184,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-sonnet-5-5",
+          "cost": 0.8478506999999998,
+          "totalTokens": 0,
+          "inputTokens": 28,
+          "outputTokens": 3902,
+          "cacheCreationTokens": 185628,
+          "cacheReadTokens": 662627,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-haiku-5-5",
+          "cost": 0.0127182,
+          "totalTokens": 0,
+          "inputTokens": 2,
+          "outputTokens": 1072,
+          "cacheCreationTokens": 60910,
+          "cacheReadTokens": 0,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-pro-orchestrator-neon",
+          "cost": 0,
+          "totalTokens": 0,
+          "inputTokens": 131541,
+          "outputTokens": 12209,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1549710,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-flash-worker-agy",
+          "cost": 0,
+          "totalTokens": 0,
+          "inputTokens": 266734,
+          "outputTokens": 8283,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1181685,
+          "totalCost": 0
         }
       ]
     }
   ],
   "toolDaily": {
     "Codex": {
-      "2026-07-28": 3.543924,
-      "2026-07-29": 7.059793900000001,
-      "2026-07-30": 14.169643,
-      "2026-07-31": 39.47141416,
-      "2026-08-01": 50.9840095,
-      "2026-08-02": 100.94598927999999,
+      "2026-07-28": 4.5138300000000005,
+      "2026-07-29": 7.452777500000001,
+      "2026-07-30": 14.357484,
+      "2026-07-31": 50.55278336,
+      "2026-08-01": 57.23746664,
+      "2026-08-02": 127.40942428000001,
       "2026-08-03": 2.7159959999999996,
       "2026-08-04": 1.923817,
       "2026-08-05": 0.846704,
-      "2026-08-08": 6.7040177,
-      "2026-08-09": 19.70382592,
-      "2026-08-10": 4.100491679999999,
+      "2026-08-08": 8.24404856,
+      "2026-08-09": 25.33548192,
+      "2026-08-10": 5.28466168,
       "2026-08-11": 86.0373615,
       "2026-08-12": 55.290994100000006,
-      "2026-08-13": 1.2189990000000002,
-      "2026-08-14": 9.417197,
-      "2026-08-15": 41.75390304000001,
-      "2026-08-16": 99.68300175999998,
-      "2026-08-17": 102.343097,
-      "2026-08-18": 100.64285039999999,
-      "2026-08-19": 97.42887599999999,
-      "2026-08-20": 56.390606399999996,
-      "2026-08-21": 58.089068000000005,
-      "2026-08-22": 0.18461119999999998,
-      "2026-08-23": 124.108227,
-      "2026-08-24": 84.283402,
-      "2026-08-25": 41.44755800000001,
-      "2026-08-26": 1.273443,
-      "2026-08-27": 41.1717608,
-      "2026-08-28": 6.4899576,
-      "2026-08-30": 18.683658519999998,
-      "2026-08-31": 11.93214896,
-      "2026-09-01": 42.763112500000005,
-      "2026-09-02": 7.664735199999999,
-      "2026-09-04": 15.800386999999999,
-      "2026-09-05": 288.99139415999997,
-      "2026-09-06": 435.7053344000001,
-      "2026-09-07": 188.5340568,
+      "2026-08-13": 1.46629856,
+      "2026-08-14": 11.819156160000002,
+      "2026-08-15": 53.231545440000005,
+      "2026-08-16": 115.84915311999998,
+      "2026-08-17": 130.065831,
+      "2026-08-18": 117.41828695999999,
+      "2026-08-19": 116.84652748000002,
+      "2026-08-20": 73.331243,
+      "2026-08-21": 74.78550999999999,
+      "2026-08-22": 0.236014,
+      "2026-08-23": 140.651293,
+      "2026-08-24": 105.82242915999998,
+      "2026-08-25": 50.351604560000006,
+      "2026-08-26": 1.40243,
+      "2026-08-27": 52.757171,
+      "2026-08-28": 8.225727000000001,
+      "2026-08-30": 23.836065119999997,
+      "2026-08-31": 15.250325759999999,
+      "2026-09-01": 51.8614566,
+      "2026-09-02": 9.791464000000001,
+      "2026-09-04": 15.98667088,
+      "2026-09-05": 290.54704036,
+      "2026-09-06": 440.9238776000001,
+      "2026-09-07": 189.0746364,
       "2026-09-08": 235.830564,
-      "2026-09-09": 12.6668448,
-      "2026-09-10": 13.510372879999998,
+      "2026-09-09": 14.1154224,
+      "2026-09-10": 15.677271479999998,
       "2026-09-11": 195.01056499999999,
       "2026-09-12": 90.54272504,
       "2026-09-13": 20.09423936,
-      "2026-09-14": 513.6443865100001,
-      "2026-09-15": 539.85830568,
+      "2026-09-14": 515.4299033100001,
+      "2026-09-15": 540.57992568,
       "2026-09-16": 639.0657588,
-      "2026-09-17": 189.39123539999997,
-      "2026-09-18": 333.60095960000007,
+      "2026-09-17": 189.9458254,
+      "2026-09-18": 334.40613880000006,
       "2026-09-19": 192.90757480000002,
       "2026-09-20": 1132.8776442399999,
-      "2026-09-21": 1111.7081945999998,
-      "2026-09-22": 238.56136739999997,
-      "2026-09-23": 62.051761559999996,
-      "2026-09-24": 20.89883472,
-      "2026-09-25": 161.9513182,
+      "2026-09-21": 1113.1073278,
+      "2026-09-22": 239.76639819999997,
+      "2026-09-23": 62.74150675999999,
+      "2026-09-24": 21.52586672,
+      "2026-09-25": 162.666279,
       "2026-09-26": 42.765458,
       "2026-09-27": 132.9017,
-      "2026-09-28": 144.72043792,
-      "2026-09-29": 10.609209519999999,
-      "2026-09-30": 66.02980468000001,
-      "2026-10-01": 75.06202780000001,
-      "2026-10-02": 133.93776296,
+      "2026-09-28": 145.49733272,
+      "2026-09-29": 11.505941519999999,
+      "2026-09-30": 67.73998228,
+      "2026-10-01": 76.1558954,
+      "2026-10-02": 134.66230776,
       "2026-10-03": 30.297108480000002,
       "2026-10-04": 30.91247486,
-      "2026-10-05": 21.297925640000003,
-      "2026-10-06": 35.89861472,
-      "2026-10-07": 56.83760736,
-      "2026-10-08": 29.79030128,
-      "2026-10-09": 2.55836168,
+      "2026-10-05": 22.847866440000004,
+      "2026-10-06": 37.20843392,
+      "2026-10-07": 58.57949936,
+      "2026-10-08": 31.400594079999998,
+      "2026-10-09": 2.94154508,
       "2026-10-11": 138.44404079999998,
-      "2026-10-12": 42.41010742,
-      "2026-10-13": 7.95970186,
-      "2026-10-14": 55.44392804,
-      "2026-10-15": 9.675464759999999,
-      "2026-10-16": 9.3287434,
+      "2026-10-12": 42.69251142,
+      "2026-10-13": 8.42450226,
+      "2026-10-14": 55.69269804,
+      "2026-10-15": 10.012198759999999,
+      "2026-10-16": 9.575758,
       "2026-10-18": 34.72616832,
-      "2026-10-19": 6.453040520000001,
-      "2026-10-20": 3.8124143,
-      "2026-10-21": 20.964984639999997,
-      "2026-10-22": 5.38545832,
-      "2026-10-23": 5.135559519999999,
+      "2026-10-19": 7.072526320000001,
+      "2026-10-20": 4.0188847,
+      "2026-10-21": 21.36687984,
+      "2026-10-22": 5.74123312,
+      "2026-10-23": 5.43358052,
       "2026-10-24": 18.83292972,
       "2026-10-25": 21.50025332,
-      "2026-10-26": 13.988169000000001,
-      "2026-10-27": 35.209402280000006,
-      "2026-10-28": 11.708804,
-      "2026-10-29": 15.55129032,
-      "2026-10-30": 19.45465652,
+      "2026-10-26": 14.3855568,
+      "2026-10-27": 35.53592908,
+      "2026-10-28": 12.0124526,
+      "2026-10-29": 15.790770120000001,
+      "2026-10-30": 19.77446212,
       "2026-10-31": 11.19275,
       "2026-11-01": 8.8578534,
-      "2026-11-02": 9.581967800000001,
-      "2026-11-03": 10.576603200000001,
-      "2026-11-04": 15.569482,
-      "2026-11-05": 20.040620399999998,
-      "2026-11-06": 13.190385199999998,
+      "2026-11-02": 9.9493242,
+      "2026-11-03": 11.0383856,
+      "2026-11-04": 15.9442806,
+      "2026-11-05": 20.3066346,
+      "2026-11-06": 13.467410199999998,
       "2026-11-07": 2.5501015999999996,
       "2026-11-08": 20.431767999999998,
-      "2026-11-09": 15.508973800000001,
-      "2026-11-10": 9.92654216,
-      "2026-11-11": 12.79096784,
-      "2026-11-12": 14.2467944,
-      "2026-11-13": 10.35653972,
+      "2026-11-09": 15.5773404,
+      "2026-11-10": 10.43313156,
+      "2026-11-11": 12.996238039999998,
+      "2026-11-12": 14.3862298,
+      "2026-11-13": 10.700085920000001,
       "2026-11-14": 8.1535676,
       "2026-11-15": 38.367066,
-      "2026-11-16": 31.816267200000002,
-      "2026-11-17": 21.605165999999997,
-      "2026-11-18": 41.0612128,
-      "2026-11-19": 53.221475,
-      "2026-11-20": 81.3978256,
+      "2026-11-16": 32.0730554,
+      "2026-11-17": 21.922012399999996,
+      "2026-11-18": 41.9414238,
+      "2026-11-19": 53.7755272,
+      "2026-11-20": 81.7478284,
       "2026-11-21": 8.1526388,
       "2026-11-22": 58.3910628,
-      "2026-11-23": 12.378726799999999,
-      "2026-11-24": 18.4985372,
-      "2026-11-25": 7.413906000000001,
-      "2026-11-26": 13.230125000000001,
-      "2026-11-27": 10.7423034,
+      "2026-11-23": 12.866936799999998,
+      "2026-11-24": 18.8190952,
+      "2026-11-25": 7.7164596,
+      "2026-11-26": 13.6503402,
+      "2026-11-27": 10.960434,
       "2026-11-28": 5.4470006,
       "2026-11-29": 60.589800399999994,
-      "2026-11-30": 22.1456768,
-      "2026-12-01": 6.229504199999999
+      "2026-11-30": 22.385216,
+      "2026-12-01": 8.3761766,
+      "2026-12-02": 7.771721
     },
     "Gemini": {},
     "Copilot": {}
