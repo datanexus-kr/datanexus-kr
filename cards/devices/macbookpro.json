@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "macbookpro",
-  "updatedAt": "2026-12-09T00:40:17.428Z",
+  "updatedAt": "2026-12-10T00:40:20.461Z",
   "totals": {
-    "totalTokens": 36095454247,
-    "inputTokens": 594539893,
-    "outputTokens": 161265175,
-    "cacheCreationTokens": 844143390,
-    "cacheReadTokens": 34502643117,
-    "totalCost": 30841.953692185012
+    "totalTokens": 36500305569,
+    "inputTokens": 596062956,
+    "outputTokens": 163207935,
+    "cacheCreationTokens": 860455276,
+    "cacheReadTokens": 34887703299,
+    "totalCost": 31081.419927185012
   },
   "daily": [
     {
@@ -4330,7 +4330,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 30.447677600000002,
+          "cost": 32.315408000000005,
           "totalTokens": 0,
           "inputTokens": 997879,
           "outputTokens": 73143,
@@ -10534,41 +10534,41 @@
     },
     {
       "period": "2026-12-09",
-      "totalTokens": 45969308,
-      "inputTokens": 1175276,
-      "outputTokens": 204391,
-      "cacheCreationTokens": 1457668,
-      "cacheReadTokens": 43114384,
-      "totalCost": 28.30654285000001,
+      "totalTokens": 292145412,
+      "inputTokens": 2016938,
+      "outputTokens": 1405826,
+      "cacheCreationTokens": 12116539,
+      "cacheReadTokens": 276575089,
+      "totalCost": 186.05395725000025,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
-          "cost": 13.212925200000003,
+          "cost": 153.8926288000001,
           "totalTokens": 0,
-          "inputTokens": 212,
-          "outputTokens": 104439,
-          "cacheCreationTokens": 996480,
-          "cacheReadTokens": 15757286,
+          "inputTokens": 2522,
+          "outputTokens": 1247246,
+          "cacheCreationTokens": 10876280,
+          "cacheReadTokens": 236032524,
           "totalCost": 0
         },
         {
           "modelName": "claude-mythos-5-2",
-          "cost": 9.266919999999999,
+          "cost": 22.0278518,
           "totalTokens": 0,
-          "inputTokens": 62,
-          "outputTokens": 24328,
-          "cacheCreationTokens": 461188,
-          "cacheReadTokens": 4571480,
+          "inputTokens": 154,
+          "outputTokens": 61286,
+          "cacheCreationTokens": 1240259,
+          "cacheReadTokens": 11970379,
           "totalCost": 0
         },
         {
           "modelName": "gpt-6.2-sol",
-          "cost": 3.1187764000000002,
+          "cost": 4.5845488,
           "totalTokens": 0,
-          "inputTokens": 474724,
-          "outputTokens": 45345,
+          "inputTokens": 967514,
+          "outputTokens": 63114,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 17158784,
+          "cacheReadTokens": 20183808,
           "totalCost": 0
         },
         {
@@ -10593,12 +10593,73 @@
         },
         {
           "modelName": "gemini-4-neon",
-          "cost": 0.1021194,
+          "cost": 1.3680960000000004,
           "totalTokens": 0,
-          "inputTokens": 22797,
-          "outputTokens": 169,
+          "inputTokens": 230085,
+          "outputTokens": 3721,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 18256,
+          "cacheReadTokens": 2614040,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-6-astra",
+          "cost": 1.57503,
+          "totalTokens": 0,
+          "inputTokens": 139182,
+          "outputTokens": 349,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 165760,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-10",
+      "totalTokens": 158675218,
+      "inputTokens": 681401,
+      "outputTokens": 741325,
+      "cacheCreationTokens": 5653015,
+      "cacheReadTokens": 151599477,
+      "totalCost": 81.7188206,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 76.3649226,
+          "totalTokens": 0,
+          "inputTokens": 1428,
+          "outputTokens": 684337,
+          "cacheCreationTokens": 5647756,
+          "cacheReadTokens": 129111133,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-6.2-sol",
+          "cost": 4.2012656,
+          "totalTokens": 0,
+          "inputTokens": 600043,
+          "outputTokens": 49371,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 21478400,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-5.6-sol",
+          "cost": 1.13115,
+          "totalTokens": 0,
+          "inputTokens": 79928,
+          "outputTokens": 7605,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1006720,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-sonnet-5-5",
+          "cost": 0.0214824,
+          "totalTokens": 0,
+          "inputTokens": 2,
+          "outputTokens": 12,
+          "cacheCreationTokens": 5259,
+          "cacheReadTokens": 3224,
           "totalCost": 0
         }
       ]
@@ -10642,7 +10703,7 @@
       "2026-09-02": 9.791464000000001,
       "2026-09-04": 15.98667088,
       "2026-09-05": 290.54704036,
-      "2026-09-06": 440.9238776000001,
+      "2026-09-06": 442.79160800000005,
       "2026-09-07": 189.0746364,
       "2026-09-08": 235.830564,
       "2026-09-09": 14.1154224,
@@ -10665,7 +10726,7 @@
       "2026-09-26": 42.765458,
       "2026-09-27": 132.9017,
       "2026-09-28": 145.49733272,
-      "2026-09-29": 11.505941519999999,
+      "2026-09-29": 11.50594152,
       "2026-09-30": 67.73998228,
       "2026-10-01": 76.1558954,
       "2026-10-02": 134.66230776,
@@ -10674,16 +10735,16 @@
       "2026-10-05": 22.847866440000004,
       "2026-10-06": 37.20843392,
       "2026-10-07": 58.57949936,
-      "2026-10-08": 31.400594079999998,
+      "2026-10-08": 31.40059408,
       "2026-10-09": 2.94154508,
       "2026-10-11": 138.44404079999998,
       "2026-10-12": 42.69251142,
       "2026-10-13": 8.42450226,
       "2026-10-14": 55.69269804,
-      "2026-10-15": 10.012198759999999,
+      "2026-10-15": 10.01219876,
       "2026-10-16": 9.575758,
       "2026-10-18": 34.72616832,
-      "2026-10-19": 7.072526320000001,
+      "2026-10-19": 7.0725263200000015,
       "2026-10-20": 4.0188847,
       "2026-10-21": 21.36687984,
       "2026-10-22": 5.74123312,
@@ -10718,7 +10779,7 @@
       "2026-11-20": 81.7478284,
       "2026-11-21": 8.1526388,
       "2026-11-22": 58.3910628,
-      "2026-11-23": 12.866936799999998,
+      "2026-11-23": 12.8669368,
       "2026-11-24": 18.8190952,
       "2026-11-25": 7.7164596,
       "2026-11-26": 13.6503402,
@@ -10734,7 +10795,8 @@
       "2026-12-06": 8.849837800000001,
       "2026-12-07": 6.2557084,
       "2026-12-08": 9.1952924,
-      "2026-12-09": 4.1938314000000005
+      "2026-12-09": 7.2346338,
+      "2026-12-10": 5.3324156
     },
     "Gemini": {},
     "Copilot": {}
