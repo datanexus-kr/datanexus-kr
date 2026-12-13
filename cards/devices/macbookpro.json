@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "macbookpro",
-  "updatedAt": "2026-12-13T00:40:13.927Z",
+  "updatedAt": "2026-12-13T06:09:13.404Z",
   "totals": {
-    "totalTokens": 37000340281,
-    "inputTokens": 600639130,
-    "outputTokens": 165654298,
-    "cacheCreationTokens": 880100251,
-    "cacheReadTokens": 35361070499,
-    "totalCost": 31346.960867925016
+    "totalTokens": 37091776173,
+    "inputTokens": 602119950,
+    "outputTokens": 165936323,
+    "cacheCreationTokens": 880348840,
+    "cacheReadTokens": 35450394872,
+    "totalCost": 31402.393241175014
   },
   "daily": [
     {
@@ -10768,12 +10768,12 @@
     },
     {
       "period": "2026-12-13",
-      "totalTokens": 3835626,
-      "inputTokens": 556269,
-      "outputTokens": 15077,
-      "cacheCreationTokens": 148326,
-      "cacheReadTokens": 3115954,
-      "totalCost": 3.8052971999999996,
+      "totalTokens": 95271518,
+      "inputTokens": 2037089,
+      "outputTokens": 297102,
+      "cacheCreationTokens": 396915,
+      "cacheReadTokens": 92440327,
+      "totalCost": 59.23767045,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6.2-sol",
@@ -10787,12 +10787,32 @@
         },
         {
           "modelName": "claude-opus-5-5",
-          "cost": 1.4273095999999996,
+          "cost": 3.9898907999999995,
           "totalTokens": 0,
-          "inputTokens": 20,
-          "outputTokens": 4917,
-          "cacheCreationTokens": 148326,
-          "cacheReadTokens": 1211058,
+          "inputTokens": 60,
+          "outputTokens": 25075,
+          "cacheCreationTokens": 396915,
+          "cacheReadTokens": 3416804,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-6.3-astra",
+          "cost": 47.8886048,
+          "totalTokens": 0,
+          "inputTokens": 984909,
+          "outputTokens": 177329,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 82290432,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-neon",
+          "cost": 4.981187250000002,
+          "totalTokens": 0,
+          "inputTokens": 495871,
+          "outputTokens": 84538,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 4828195,
           "totalCost": 0
         }
       ]
@@ -10932,7 +10952,7 @@
       "2026-12-10": 31.7668642,
       "2026-12-11": 17.1630628,
       "2026-12-12": 2.2543896,
-      "2026-12-13": 2.3779876
+      "2026-12-13": 50.340573199999994
     },
     "Gemini": {},
     "Copilot": {}
